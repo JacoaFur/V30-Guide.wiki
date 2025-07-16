@@ -1,0 +1,7 @@
+Usually stock twrp zips are made directly from a kdz but this usually creates issues in certain circumstances like after flashing aosp.
+
+All my zips that have a kdz are made from edl backups after flashing nougat then pie (skipping oreo) then patching with the usual zips (root checker daemon remover and force encrypt disabler) and shrinking the system partition slightly to ensure cross compatibility, unfortunately H930DS doesn't always boot so I had to replace system img and that model as well as US998 zips usually don't fix every bug from aosp and such. I'll remake a few after getting a new battery, maybe even make oreo zips for every model with an available kdz.
+https://sourceforge.net/projects/jacoas-v30-files/files/Stock%20Roms/
+It seems the most important part about fixing pie is just wiping persist? Sometimes that alone is enough to fix sensor issues and such.
+
+KDZs are still usually the best option if you flash nougat before oreo/pie, don't flash oreo before pie or pie before oreo. To fix issues on oreo and aosp based on oreo blobs just flash nougat kdz before oreo, though my oreo zips have been proven to eliminate the need for nougat as well. I'll need to run more comparisons.
